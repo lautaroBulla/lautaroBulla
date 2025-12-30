@@ -3,7 +3,7 @@
 <br />
 
 - 🔭 Actualmente busco trabajo
-- 👷🏼‍♂️ Más de 1 año de experiencia
+- 👷🏼‍♂️ 1 año y medio de experiencia
 - 📖 Proactivo en mi aprendizaje
 
 <hr />
