@@ -37,7 +37,7 @@
 
 <h3 align="center">Tech Stack</h3>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,ts,vue,nuxtjs,angular" height="40" alt="Frontend Skills" />
+  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,angular,js,ts,html,css,tailwind" height="40" alt="Frontend Skills" />
   <br />
   <img src="https://skillicons.dev/icons?i=cs,net,php,laravel,mysql,postgres,sqlserver" height="40" alt="Backend Skills" />
   <br />
