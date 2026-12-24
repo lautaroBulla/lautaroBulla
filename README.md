@@ -1,45 +1,93 @@
-<h2 align="center">¡Hola! 🫡 Soy Lautaro Portillo</h2>
-<h3 align="center">Desarrollador Full-Stack | Tecnólogo en Informática 👨🏼‍💻</h3>
+<h1 align="center">Lautaro Portillo</h1>
 
 <p align="center">
-  Soy un desarrollador apasionado por construir soluciones escalables y eficientes. Con <b>1 año y medio de experiencia profesional</b>, me especializo en el desarrollo de aplicaciones robustas utilizando <b>.NET</b> y <b>Laravel</b> en el backend, junto con <b>Nuxt/Vue</b> en el frontend.
+  <strong>Software Developer · Backend · Microsoft Power Platform</strong>
 </p>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/-Full--Stack-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/-Cloud_Enthusiast-orange?style=flat-square" />
-  <img src="https://img.shields.io/badge/-Uruguay-lightblue?style=flat-square" />
-</div>
+<p align="center">
+  Montevideo, Uruguay
+</p>
 
-<br />
+<p align="center">
+  <a href="https://www.linkedin.com/in/lautaroportillo/">LinkedIn</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://lautaroportillo.dev">Portfolio</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:lautaro.portillo.bulla@gmail.com">Email</a>
+</p>
 
-- 🔍 **Búsqueda Activa:** Abierto a nuevas oportunidades como Desarrollador Full-Stack, Backend (.NET / PHP) o Frontend.
-- 🎯 **Próximo Objetivo:** Preparándome para la certificación **Microsoft Certified: Azure Developer Associate (AZ-204)**.
-- 🚀 **Enfocado en:** Arquitecturas limpias, Cloud Computing y optimización de procesos.
-- 🛠️ **Experiencia real:** Desarrollo de APIs centralizadas, sistemas estadísticos públicos y backoffices administrativos.
+## About
 
-<hr />
+Software Developer with a degree in Information Technology and
+professional experience in backend development, enterprise applications
+and business process automation.
 
-<h3 align="center">Contacto & Redes</h3>
-<div align="center">
+Currently working as a **Power Platform Developer at Banco de Seguros
+del Estado (BSE)**, developing internal applications, automating
+business processes and contributing to application lifecycle management
+with Azure DevOps.
+
+My background includes building REST APIs, administrative systems
+and data-driven web applications using .NET, Laravel and Vue.js.
+
+I am particularly interested in software architecture, cloud
+infrastructure, DevOps practices and maintainable software design.
+
+## Technical Expertise
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel&theme=dark" height="40" alt="Backend" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=vue,nuxtjs,angular,ts,js,tailwind&theme=dark" height="40" alt="Frontend" />
+
+**Databases**
+
+PostgreSQL · MySQL · SQL Server
+
+**Cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=azure,aws,docker,git,github,githubactions&theme=dark" height="40" alt="Cloud and DevOps" />
+
+Azure DevOps · CI/CD · Application Lifecycle Management
+
+**Microsoft Power Platform**
+
+Power Apps · Power Automate · SharePoint · Power Platform Governance
+
+## Professional Experience
+
+### Power Platform Developer
+**Banco de Seguros del Estado (BSE)** · July 2026 – Present
+
+- Develop enterprise applications and automated business workflows
+  using Microsoft Power Platform.
+- Build reusable components to ensure consistency across applications.
+- Contribute to CI/CD pipelines and deployment processes across
+  development, testing and production environments.
+- Establish development standards, technical documentation and
+  platform governance practices.
+
+## Education & Certifications
+
+- **Information Technology Degree** — Tecnólogo en Informática
+- **Microsoft DevOps Engineering AZ-400** — Microsoft via Coursera
+- **AWS Academy Cloud Foundations** — AWS Academy
+
+## Areas of Interest
+
+- Software Architecture
+- Backend Engineering
+- Cloud Computing
+- DevOps & Platform Engineering
+- Business Process Automation
+
+---
+
+<p align="center">
   <a href="mailto:lautaro.portillo.bulla@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    lautaro.portillo.bulla@gmail.com
   </a>
-  <a href="https://www.linkedin.com/in/lautaroportillo/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://lautaroportillo.dev" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-</div>
-
-<hr />
-
-<h3 align="center">Tech Stack</h3>
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,angular,js,ts,html,css,tailwind" height="40" alt="Frontend Skills" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=cs,net,php,laravel,mysql,postgres,sqlserver" height="40" alt="Backend Skills" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=azure,aws,docker,git,github,postman" height="40" alt="Tools" />
-</div>
+</p>
