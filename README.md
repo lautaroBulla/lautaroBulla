@@ -1,8 +1,8 @@
-<h1 align="center">Lautaro Portillo</h1>
+<h1 align="center">Lautaro Portillo Bulla</h1>
 
-<p align="center">
-  <strong>Software Developer · Backend · Microsoft Power Platform</strong>
-</p>
+<h3 align="center">
+  Software Developer | Backend · Power Platform · DevOps
+</h3>
 
 <p align="center">
   Montevideo, Uruguay
@@ -10,84 +10,69 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lautaroportillo/">LinkedIn</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
+  &nbsp; • &nbsp;
   <a href="https://lautaroportillo.dev">Portfolio</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
+  &nbsp; • &nbsp;
   <a href="mailto:lautaro.portillo.bulla@gmail.com">Email</a>
 </p>
 
-## About
+## About me
 
-Software Developer with a degree in Information Technology and
-professional experience in backend development, enterprise applications
-and business process automation.
+Software Developer with a background in Information Technology (UTEC)
+and a focus on backend development, software architecture, and enterprise automation.
 
-Currently working as a **Power Platform Developer at Banco de Seguros
-del Estado (BSE)**, developing internal applications, automating
-business processes and contributing to application lifecycle management
-with Azure DevOps.
+I currently work as a **Power Platform Developer at Banco de Seguros del Estado (BSE)**,
+contributing to enterprise application development, process automation,
+platform governance, and application lifecycle management (ALM) with Azure DevOps.
 
-My background includes building REST APIs, administrative systems
-and data-driven web applications using .NET, Laravel and Vue.js.
+My professional experience combines traditional software development,
+cloud technologies, and low-code platforms, with an emphasis on maintainability,
+code quality, and development best practices.
 
-I am particularly interested in software architecture, cloud
-infrastructure, DevOps practices and maintainable software design.
+## Professional highlights
 
-## Technical Expertise
+- Contributed to the development and deployment of **3 enterprise applications
+  and 24 automated workflows** serving approximately **200 employees**.
+- Designed and developed a public statistics platform serving approximately
+  **1,000 monthly users**.
+- Developed **5 internal applications** to digitalize administrative processes.
+- Designed a centralized REST API to share business logic across applications.
+- Contributed to development standards, reusable component libraries,
+  and Power Platform governance.
 
-**Backend**
+## Technical skills
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel&theme=dark" height="40" alt="Backend" />
+#### Backend
 
-**Frontend**
+<img src="https://skillicons.dev/icons?i=cs,dotnet,php,laravel" height="40" alt="C#, .NET, PHP, Laravel" />
 
-<img src="https://skillicons.dev/icons?i=vue,nuxtjs,angular,ts,js,tailwind&theme=dark" height="40" alt="Frontend" />
+#### Frontend
 
-**Databases**
+<img src="https://skillicons.dev/icons?i=js,ts,vue,nuxtjs,tailwind" height="40" alt="JavaScript, TypeScript, Vue, Nuxt, Tailwind CSS" />
 
-PostgreSQL · MySQL · SQL Server
+#### Databases
 
-**Cloud & DevOps**
+<img src="https://skillicons.dev/icons?i=mysql,postgres" height="40" alt="MySQL, PostgreSQL" />
 
-<img src="https://skillicons.dev/icons?i=azure,aws,docker,git,github,githubactions&theme=dark" height="40" alt="Cloud and DevOps" />
+MySQL · PostgreSQL · SQL Server
 
-Azure DevOps · CI/CD · Application Lifecycle Management
+#### Cloud & DevOps
 
-**Microsoft Power Platform**
+<img src="https://skillicons.dev/icons?i=azure,aws,docker,git,githubactions" height="40" alt="Azure, AWS, Docker, Git, GitHub Actions" />
 
-Power Apps · Power Automate · SharePoint · Power Platform Governance
+Azure DevOps · CI/CD · Application Lifecycle Management (ALM)
 
-## Professional Experience
+#### Microsoft Power Platform
 
-### Power Platform Developer
-**Banco de Seguros del Estado (BSE)** · July 2026 – Present
+Power Apps · Power Automate · SharePoint · Data Loss Prevention (DLP)
 
-- Develop enterprise applications and automated business workflows
-  using Microsoft Power Platform.
-- Build reusable components to ensure consistency across applications.
-- Contribute to CI/CD pipelines and deployment processes across
-  development, testing and production environments.
-- Establish development standards, technical documentation and
-  platform governance practices.
+## Education
 
-## Education & Certifications
+**Information Technology — Universidad Tecnológica (UTEC)**  
+Tecnólogo en Informática · 2022 – 2024
 
-- **Information Technology Degree** — Tecnólogo en Informática
-- **Microsoft DevOps Engineering AZ-400** — Microsoft via Coursera
-- **AWS Academy Cloud Foundations** — AWS Academy
+## Contact
 
-## Areas of Interest
-
-- Software Architecture
-- Backend Engineering
-- Cloud Computing
-- DevOps & Platform Engineering
-- Business Process Automation
-
----
-
-<p align="center">
-  <a href="mailto:lautaro.portillo.bulla@gmail.com">
-    lautaro.portillo.bulla@gmail.com
-  </a>
-</p>
+- **Email:** [lautaro.portillo.bulla@gmail.com](mailto:lautaro.portillo.bulla@gmail.com)
+- **LinkedIn:** [lautaroportillo](https://www.linkedin.com/in/lautaroportillo/)
+- **Portfolio:** [lautaroportillo.dev](https://lautaroportillo.dev)
